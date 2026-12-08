@@ -10,7 +10,7 @@
   --cream: #eef3eb;
   --line: #e3e9df;
   --coral: #d98b6f;
-  --serif: "Manrope", "Segoe UI", sans-serif;
+  --font-heading: "Inter", "Segoe UI", sans-serif;
   --radius-card: 16px;
   --shadow-card: 0 18px 48px #20342c12, 0 3px 8px #20342c08;
 }
@@ -33,7 +33,7 @@ body {
   background-size: 140% 140%, 150% 150%, auto;
   background-position: 0% 0%, 100% 100%, 0 0;
   color: var(--ink);
-  font-family: "DM Sans", "Segoe UI", sans-serif;
+  font-family: "Inter", "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
   animation: background-drift 18s ease-in-out infinite alternate;
 }
@@ -277,7 +277,7 @@ p {
 h1,
 h2,
 .path-card h3 {
-  font-family: var(--serif);
+  font-family: var(--font-heading);
 }
 
 h1 {
@@ -750,7 +750,7 @@ h2 span {
 
 .preview-content h2 {
   margin: 0 0 7px;
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: 22px;
   letter-spacing: -.6px;
 }
@@ -1260,7 +1260,7 @@ h2 {
 
 .lesson-panel h3 {
   margin: 0 0 10px;
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: 28px;
   letter-spacing: -.7px;
 }
@@ -1563,7 +1563,7 @@ h2 {
 }
 
 .price-value {
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: 44px;
   font-weight: 800;
   letter-spacing: -2px;
@@ -1662,7 +1662,7 @@ h2 {
 
 .checkout-heading h3 {
   margin: 0;
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: 24px;
   letter-spacing: -.7px;
 }
@@ -1830,7 +1830,7 @@ h2 {
 
 .step-number {
   color: #8b9f88;
-  font-family: var(--serif);
+  font-family: var(--font-heading);
   font-size: 13px;
   font-weight: 700;
 }

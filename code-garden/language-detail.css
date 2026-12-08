@@ -106,7 +106,7 @@
 }
 
 .detail-orbit-card strong {
-    font-family: var(--serif);
+    font-family: var(--font-heading);
     font-size: 19px;
 }
 
@@ -203,7 +203,7 @@
 
 .detail-concept-grid h3 {
     margin: 0 0 7px;
-    font-family: var(--serif);
+    font-family: var(--font-heading);
     font-size: 16px;
 }
 
@@ -272,7 +272,7 @@
     background: #ffffff0d;
     color: #e7eee4;
     cursor: pointer;
-    font-family: "DM Sans", sans-serif;
+    font-family: "Inter", sans-serif;
     font-size: 10px;
     transition: background .2s ease;
 }
