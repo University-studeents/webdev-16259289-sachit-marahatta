@@ -1,25 +1,8 @@
 const progressKey = "code-garden-completed";
-const subscriptionKey = "code-garden-subscription";
 const language = document.body.dataset.languagePage;
 const validLanguages = ["html", "css", "python"];
 const completeButton = document.querySelector("#detail-complete");
 const detailFeedback = document.querySelector(".detail-feedback");
-const subscriptionGate = document.querySelector("#subscription-gate");
-let activePlan = null;
-
-try {
-    activePlan = localStorage.getItem(subscriptionKey);
-} catch (error) {
-    console.warn("Could not read the demo subscription.", error);
-}
-
-if (activePlan !== "Maker" && activePlan !== "Studio") {
-    document.querySelectorAll(".language-detail-main > :not(.detail-breadcrumb):not(#subscription-gate)")
-        .forEach((section) => {
-            section.hidden = true;
-        });
-    subscriptionGate.hidden = false;
-}
 
 function readProgress() {
     try {

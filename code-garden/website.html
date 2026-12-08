@@ -37,7 +37,6 @@
             <nav class="main-nav" aria-label="Main navigation">
                 <a href="#paths">Learning paths</a>
                 <a href="languages.html">Language guide</a>
-                <a href="#plans">Plans</a>
                 <a href="#approach">Our approach</a>
             </nav>
             <a class="progress-link" href="#paths">
@@ -256,119 +255,6 @@
                     </div>
                 </div>
             </section>
-        </section>
-
-        <section class="pricing-section" id="plans" aria-labelledby="plans-title">
-            <div class="pricing-heading">
-                <div>
-                    <p class="eyebrow"><span class="eyebrow-dot"></span> Learn at your own pace</p>
-                    <h2 id="plans-title">A plan for every <span>next step.</span></h2>
-                </div>
-                <div class="billing-toggle" aria-label="Billing period">
-                    <button class="billing-option is-active" type="button" data-billing="monthly"
-                        aria-pressed="true">Monthly</button>
-                    <button class="billing-option" type="button" data-billing="yearly"
-                        aria-pressed="false">Yearly <span>Save 20%</span></button>
-                </div>
-            </div>
-
-            <div class="plan-content-summary" aria-label="Subscription content access">
-                <div><span aria-hidden="true">&lt;/&gt;</span><strong>HTML</strong><small>Structure</small></div>
-                <span class="summary-plus" aria-hidden="true">+</span>
-                <div><span aria-hidden="true">✳</span><strong>CSS</strong><small>Style</small></div>
-                <span class="summary-plus" aria-hidden="true">+</span>
-                <div><span aria-hidden="true">Py</span><strong>Python</strong><small>Logic</small></div>
-                <p>Preview a lesson free; subscribe to unlock every guide.</p>
-            </div>
-
-            <div class="pricing-grid">
-                <article class="pricing-card">
-                    <div class="plan-heading">
-                        <span class="plan-name">Starter</span>
-                        <span class="plan-icon" aria-hidden="true">✿</span>
-                    </div>
-                    <p class="plan-description">Preview the first lessons and choose your starting language.</p>
-                    <p class="plan-price"><span class="price-value" data-monthly="$0" data-yearly="$0">$0</span><span
-                            class="price-period">/ month</span></p>
-                    <a class="plan-button plan-button-secondary" href="#paths">Start for free <span
-                            aria-hidden="true">→</span></a>
-                    <ul class="plan-features">
-                        <li><span aria-hidden="true">✓</span> 3 starter lessons across HTML, CSS &amp; Python</li>
-                        <li><span aria-hidden="true">✓</span> Save your progress</li>
-                        <li><span aria-hidden="true">✓</span> Community practice prompts</li>
-                    </ul>
-                </article>
-
-                <article class="pricing-card pricing-card-featured">
-                    <span class="popular-label">Most popular</span>
-                    <div class="plan-heading">
-                        <span class="plan-name">Maker</span>
-                        <span class="plan-icon" aria-hidden="true">✦</span>
-                    </div>
-                    <p class="plan-description">Read every HTML, CSS, and Python lesson with guided projects and extra practice.</p>
-                    <p class="plan-price"><span class="price-value" data-monthly="$8" data-yearly="$6">$8</span><span
-                            class="price-period" data-period="/ month">/ month</span></p>
-                    <button class="plan-button plan-button-primary" type="button" data-plan="Maker">Choose Maker <span
-                            aria-hidden="true">→</span></button>
-                    <ul class="plan-features">
-                        <li><span aria-hidden="true">✓</span> All lessons in HTML, CSS &amp; Python</li>
-                        <li><span aria-hidden="true">✓</span> Weekly mini projects</li>
-                        <li><span aria-hidden="true">✓</span> Downloadable practice files</li>
-                        <li><span aria-hidden="true">✓</span> Learning streak reminders</li>
-                    </ul>
-                </article>
-
-                <article class="pricing-card">
-                    <div class="plan-heading">
-                        <span class="plan-name">Studio</span>
-                        <span class="plan-icon" aria-hidden="true">↗</span>
-                    </div>
-                    <p class="plan-description">Complete all three learning paths with code reviews and a clear project roadmap.</p>
-                    <p class="plan-price"><span class="price-value" data-monthly="$18" data-yearly="$14">$18</span><span
-                            class="price-period" data-period="/ month">/ month</span></p>
-                    <button class="plan-button plan-button-secondary" type="button" data-plan="Studio">Choose Studio <span
-                            aria-hidden="true">→</span></button>
-                    <ul class="plan-features">
-                        <li><span aria-hidden="true">✓</span> Everything in Maker</li>
-                        <li><span aria-hidden="true">✓</span> Personal project roadmap</li>
-                        <li><span aria-hidden="true">✓</span> Monthly code review</li>
-                        <li><span aria-hidden="true">✓</span> Priority help from mentors</li>
-                    </ul>
-                </article>
-            </div>
-            <section class="checkout-panel" id="checkout-panel" aria-labelledby="checkout-title" hidden>
-                <div class="checkout-heading">
-                    <div>
-                        <p class="eyebrow">Checkout preview</p>
-                        <h3 id="checkout-title" tabindex="-1">Enter your payment details.</h3>
-                    </div>
-                    <button class="checkout-close" type="button" data-checkout-close>Close</button>
-                </div>
-                <p class="checkout-notice"><strong>Demo only:</strong> submitting activates access in this browser,
-                    but no payment is processed. Use placeholder details only; card information is not saved or sent.</p>
-                <div class="checkout-summary" aria-live="polite">
-                    <span><strong id="checkout-plan">Maker</strong><small id="checkout-frequency">Billed monthly</small></span>
-                    <strong id="checkout-amount">$8</strong>
-                </div>
-                <form class="checkout-form" id="checkout-form" autocomplete="off">
-                    <label class="checkout-field checkout-field-wide" for="checkout-name">Name on card</label>
-                    <input class="checkout-input checkout-field-wide" id="checkout-name" required>
-                    <label class="checkout-field checkout-field-wide" for="checkout-card-number">Card number</label>
-                    <input class="checkout-input checkout-field-wide" id="checkout-card-number" type="text"
-                        inputmode="numeric" placeholder="0000 0000 0000 0000"
-                        pattern="(?:[0-9][\x20\x2D]?){12,18}[0-9]" title="Enter 13 to 19 digits, with optional spaces or hyphens."
-                        required>
-                    <label class="checkout-field" for="checkout-expiry">Expiry date</label>
-                    <label class="checkout-field" for="checkout-cvc">Security code</label>
-                    <input class="checkout-input" id="checkout-expiry" type="text" inputmode="numeric"
-                        placeholder="MM/YY" pattern="(0[1-9]|1[0-2])/[0-9]{2}" title="Use MM/YY format." required>
-                    <input class="checkout-input" id="checkout-cvc" type="text" inputmode="numeric"
-                        placeholder="CVC" pattern="[0-9]{3,4}" title="Enter a 3 or 4 digit security code." required>
-                    <button class="plan-button plan-button-primary checkout-submit" type="submit">Activate demo subscription</button>
-                    <p class="checkout-feedback" id="checkout-feedback" role="status" aria-live="polite"></p>
-                </form>
-            </section>
-            <p class="pricing-feedback" id="pricing-feedback" role="status" aria-live="polite"></p>
         </section>
 
         <section class="approach-section" id="approach" aria-labelledby="approach-title">
