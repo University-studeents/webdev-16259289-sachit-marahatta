@@ -292,6 +292,10 @@
     white-space: pre;
 }
 
+.detail-code-card pre:focus-visible {
+    outline-offset: -4px;
+}
+
 .copy-feedback {
     min-height: 14px;
     margin: 0;
