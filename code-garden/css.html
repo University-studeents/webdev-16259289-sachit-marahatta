@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f3">
+    <meta name="description" content="Learn CSS basics: selectors, colors, layout, responsive design, and animation.">
+    <title>Learn CSS — Code Garden</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="website.css">
+    <link rel="stylesheet" href="language-detail.css">
+    <script src="language-detail.js" defer></script>
+</head>
+
+<body data-language-page="css">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="website.html" aria-label="Code Garden home"><span class="brand-mark" aria-hidden="true">✿</span><span>code garden</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="website.html#paths">Learning paths</a>
+                <a href="website.html#approach">Our approach</a>
+                <a href="languages.html">Language guide</a>
+                <a class="is-current" href="css.html" aria-current="page">CSS</a>
+                <a href="html.html">HTML</a>
+                <a href="python.html">Python</a>
+            </nav>
+            <a class="progress-link" href="website.html#paths"><span class="progress-icon" aria-hidden="true">✓</span><span><strong id="progress-count">0 of 3</strong><small>lessons complete</small></span></a>
+        </div>
+    </header>
+
+    <main id="main" class="language-detail-main">
+        <nav class="detail-breadcrumb" aria-label="Breadcrumb">
+            <a href="website.html">Home</a><span aria-hidden="true">/</span>
+            <a href="website.html#paths">Learning paths</a><span aria-hidden="true">/</span>
+            <span aria-current="page">CSS</span>
+        </nav>
+        <section class="subscription-gate" id="subscription-gate" aria-labelledby="subscription-gate-title" hidden>
+            <div class="subscription-gate-card">
+                <p class="eyebrow">A little more learning</p>
+                <h1 id="subscription-gate-title">Unlock the full CSS guide.</h1>
+                <p>Try the free mini lesson on the home page. Choose a Maker or Studio plan to unlock this full guide and its projects.</p>
+                <a class="button button-primary" href="website.html#plans">View subscription plans <span aria-hidden="true">→</span></a>
+                <p class="subscription-demo-note">This site uses a demo subscription and does not process payments.</p>
+            </div>
+        </section>
+        <section class="detail-hero css-detail">
+            <div>
+                <p class="eyebrow"><span class="eyebrow-dot"></span> 02 / The personality</p>
+                <h1>Meet <span>CSS.</span></h1>
+                <p>CSS (Cascading Style Sheets) controls how web pages look and fit different screens. Use it to set color, type, spacing, layout, and motion.</p>
+                <a class="button button-primary" href="#first-example">See a first example <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="detail-orbit-card" aria-hidden="true">
+                <span class="detail-orbit-icon css-icon">✳</span>
+                <strong>Style</strong>
+                <span>colors, shapes, spacing, and motion</span>
+            </div>
+        </section>
+
+        <section class="detail-concepts" aria-labelledby="css-concepts-title">
+            <div class="detail-section-heading">
+                <p class="eyebrow">The building blocks</p>
+                <h2 id="css-concepts-title">Rules style your elements.</h2>
+                <p>A CSS rule pairs a selector (what to change) with declarations (how to change it).</p>
+            </div>
+            <div class="detail-concept-grid">
+                <article><span>Selectors</span><h3>Choose elements</h3><p>Target a tag, class, or specific state.</p></article>
+                <article><span>Box model</span><h3>Shape the space</h3><p>Adjust content, padding, borders, and margins.</p></article>
+                <article><span>Flexbox &amp; Grid</span><h3>Arrange a layout</h3><p>Place items in flexible rows or a grid.</p></article>
+                <article><span>Media queries</span><h3>Adapt to screens</h3><p>Make layouts feel good on phones and desktops.</p></article>
+            </div>
+        </section>
+
+        <section class="detail-example" id="first-example" aria-labelledby="css-example-title">
+            <div class="detail-example-copy">
+                <p class="eyebrow">Try this tiny style</p>
+                <h2 id="css-example-title">Give a card room to breathe.</h2>
+                <p>The selector finds every element with the <code>garden-card</code> class. The declarations add space, color, and rounded corners.</p>
+                <p class="detail-tip"><span aria-hidden="true">✦</span> Change a color or spacing value and see how the mood shifts.</p>
+            </div>
+            <div class="detail-code-card">
+                <div class="detail-code-header"><span>styles.css</span><button class="copy-snippet" type="button" data-copy>Copy code</button></div>
+                <pre><code data-snippet>.garden-card {
+  display: grid;
+  gap: 1rem;
+  padding: 24px;
+  background: #eef5e9;
+  border-radius: 16px;
+}</code></pre>
+                <p class="copy-feedback" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="detail-finish">
+            <div><p class="eyebrow">Your first little win</p><h2>Ready to style a page?</h2><p>Mark this guide complete, then explore another language when you like.</p></div>
+            <button class="complete-button" id="detail-complete" type="button" aria-pressed="false">Mark CSS guide complete <span aria-hidden="true">✓</span></button>
+            <p class="detail-feedback" role="status" aria-live="polite"></p>
+        </section>
+        <nav class="detail-next" aria-label="Other language guides"><a href="html.html">← HTML</a><a href="python.html">Next: Python →</a></nav>
+    </main>
+
+    <footer class="site-footer"><a class="brand footer-brand" href="website.html"><span class="brand-mark" aria-hidden="true">✿</span><span>code garden</span></a><p>Made for curious minds and first tries <span aria-hidden="true">✿</span></p><a class="back-to-top" href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f3">
+    <meta name="description" content="Learn Python basics: variables, functions, loops, and decisions.">
+    <title>Learn Python — Code Garden</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="website.css">
+    <link rel="stylesheet" href="language-detail.css">
+    <script src="language-detail.js" defer></script>
+</head>
+
+<body data-language-page="python">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="website.html" aria-label="Code Garden home"><span class="brand-mark" aria-hidden="true">✿</span><span>code garden</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="website.html#paths">Learning paths</a>
+                <a href="website.html#approach">Our approach</a>
+                <a href="languages.html">Language guide</a>
+                <a class="is-current" href="python.html" aria-current="page">Python</a>
+                <a href="html.html">HTML</a>
+                <a href="css.html">CSS</a>
+            </nav>
+            <a class="progress-link" href="website.html#paths"><span class="progress-icon" aria-hidden="true">✓</span><span><strong id="progress-count">0 of 3</strong><small>lessons complete</small></span></a>
+        </div>
+    </header>
+
+    <main id="main" class="language-detail-main">
+        <nav class="detail-breadcrumb" aria-label="Breadcrumb">
+            <a href="website.html">Home</a><span aria-hidden="true">/</span>
+            <a href="website.html#paths">Learning paths</a><span aria-hidden="true">/</span>
+            <span aria-current="page">Python</span>
+        </nav>
+        <section class="subscription-gate" id="subscription-gate" aria-labelledby="subscription-gate-title" hidden>
+            <div class="subscription-gate-card">
+                <p class="eyebrow">A little more learning</p>
+                <h1 id="subscription-gate-title">Unlock the full Python guide.</h1>
+                <p>Try the free mini lesson on the home page. Choose a Maker or Studio plan to unlock this full guide and its projects.</p>
+                <a class="button button-primary" href="website.html#plans">View subscription plans <span aria-hidden="true">→</span></a>
+                <p class="subscription-demo-note">This site uses a demo subscription and does not process payments.</p>
+            </div>
+        </section>
+        <section class="detail-hero python-detail">
+            <div>
+                <p class="eyebrow"><span class="eyebrow-dot"></span> 03 / The logic</p>
+                <h1>Meet <span>Python.</span></h1>
+                <p>Python is a general-purpose programming language with readable syntax. It can automate everyday tasks, work with data, and power tools and applications.</p>
+                <a class="button button-primary" href="#first-example">See a first example <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="detail-orbit-card" aria-hidden="true">
+                <span class="detail-orbit-icon python-icon">Py</span>
+                <strong>Instructions</strong>
+                <span>turning ideas into repeatable actions</span>
+            </div>
+        </section>
+
+        <section class="detail-concepts" aria-labelledby="python-concepts-title">
+            <div class="detail-section-heading">
+                <p class="eyebrow">The building blocks</p>
+                <h2 id="python-concepts-title">Small instructions make a program.</h2>
+                <p>Combine values, decisions, and reusable functions to describe what the computer should do.</p>
+            </div>
+            <div class="detail-concept-grid">
+                <article><span>Variables</span><h3>Keep a value</h3><p>Give a piece of information a useful name.</p></article>
+                <article><span>Functions</span><h3>Reuse instructions</h3><p>Group steps that perform one task.</p></article>
+                <article><span>Conditions</span><h3>Make a choice</h3><p>Run different code depending on a result.</p></article>
+                <article><span>Loops</span><h3>Repeat a task</h3><p>Work through items without repeating yourself.</p></article>
+            </div>
+        </section>
+
+        <section class="detail-example" id="first-example" aria-labelledby="python-example-title">
+            <div class="detail-example-copy">
+                <p class="eyebrow">Try this tiny program</p>
+                <h2 id="python-example-title">Make a reusable greeting.</h2>
+                <p>The function takes a name, builds a message, and returns it. The last line calls the function and prints the result.</p>
+                <p class="detail-tip"><span aria-hidden="true">✦</span> Try changing <code>"maker"</code> to your own name.</p>
+            </div>
+            <div class="detail-code-card">
+                <div class="detail-code-header"><span>hello.py</span><button class="copy-snippet" type="button" data-copy>Copy code</button></div>
+                <pre><code data-snippet>def welcome(name):
+    message = f"Hello, {name}!"
+    return message
+
+print(welcome("maker"))</code></pre>
+                <p class="code-output">Output <code>Hello, maker!</code></p>
+                <p class="copy-feedback" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="detail-finish">
+            <div><p class="eyebrow">Your first little win</p><h2>Ready to write your first program?</h2><p>Mark this guide complete, then explore another language whenever you're ready.</p></div>
+            <button class="complete-button" id="detail-complete" type="button" aria-pressed="false">Mark Python guide complete <span aria-hidden="true">✓</span></button>
+            <p class="detail-feedback" role="status" aria-live="polite"></p>
+        </section>
+        <nav class="detail-next" aria-label="Other language guides"><a href="css.html">← CSS</a><a href="html.html">Explore HTML →</a></nav>
+    </main>
+
+    <footer class="site-footer"><a class="brand footer-brand" href="website.html"><span class="brand-mark" aria-hidden="true">✿</span><span>code garden</span></a><p>Made for curious minds and first tries <span aria-hidden="true">✿</span></p><a class="back-to-top" href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+
+</html>

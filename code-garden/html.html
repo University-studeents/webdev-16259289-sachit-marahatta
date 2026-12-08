@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f3">
+    <meta name="description" content="Learn HTML basics: semantic elements, links, forms, and page structure.">
+    <title>Learn HTML — Code Garden</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="website.css">
+    <link rel="stylesheet" href="language-detail.css">
+    <script src="language-detail.js" defer></script>
+</head>
+
+<body data-language-page="html">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="website.html" aria-label="Code Garden home"><span class="brand-mark" aria-hidden="true">✿</span><span>code garden</span></a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="website.html#paths">Learning paths</a>
+                <a href="website.html#approach">Our approach</a>
+                <a href="languages.html">Language guide</a>
+                <a class="is-current" href="html.html" aria-current="page">HTML</a>
+                <a href="css.html">CSS</a>
+                <a href="python.html">Python</a>
+            </nav>
+            <a class="progress-link" href="website.html#paths"><span class="progress-icon" aria-hidden="true">✓</span><span><strong id="progress-count">0 of 3</strong><small>lessons complete</small></span></a>
+        </div>
+    </header>
+
+    <main id="main" class="language-detail-main">
+        <nav class="detail-breadcrumb" aria-label="Breadcrumb">
+            <a href="website.html">Home</a><span aria-hidden="true">/</span>
+            <a href="website.html#paths">Learning paths</a><span aria-hidden="true">/</span>
+            <span aria-current="page">HTML</span>
+        </nav>
+        <section class="subscription-gate" id="subscription-gate" aria-labelledby="subscription-gate-title" hidden>
+            <div class="subscription-gate-card">
+                <p class="eyebrow">A little more learning</p>
+                <h1 id="subscription-gate-title">Unlock the full HTML guide.</h1>
+                <p>Try the free mini lesson on the home page. Choose a Maker or Studio plan to unlock this full guide and its projects.</p>
+                <a class="button button-primary" href="website.html#plans">View subscription plans <span aria-hidden="true">→</span></a>
+                <p class="subscription-demo-note">This site uses a demo subscription and does not process payments.</p>
+            </div>
+        </section>
+        <section class="detail-hero html-detail">
+            <div>
+                <p class="eyebrow"><span class="eyebrow-dot"></span> 01 / The structure</p>
+                <h1>Meet <span>HTML.</span></h1>
+                <p>HTML (HyperText Markup Language) gives web content structure and meaning. It tells the browser which text is a heading, where a section begins, and what a link points to.</p>
+                <a class="button button-primary" href="#first-example">See a first example <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="detail-orbit-card" aria-hidden="true">
+                <span class="detail-orbit-icon html-icon">&lt;/&gt;</span>
+                <strong>Content</strong>
+                <span>organized into meaningful elements</span>
+            </div>
+        </section>
+
+        <section class="detail-concepts" aria-labelledby="html-concepts-title">
+            <div class="detail-section-heading">
+                <p class="eyebrow">The building blocks</p>
+                <h2 id="html-concepts-title">A page is made of elements.</h2>
+                <p>Most elements have an opening tag, content, and a closing tag. Choose an element based on what the content means.</p>
+            </div>
+            <div class="detail-concept-grid">
+                <article><span>&lt;h1&gt;</span><h3>Headings</h3><p>Give a page and its sections a clear hierarchy.</p></article>
+                <article><span>&lt;p&gt;</span><h3>Paragraphs</h3><p>Wrap regular text into readable blocks.</p></article>
+                <article><span>&lt;a&gt;</span><h3>Links</h3><p>Connect people to another page or resource.</p></article>
+                <article><span>&lt;form&gt;</span><h3>Forms</h3><p>Collect information such as a name or search.</p></article>
+            </div>
+        </section>
+
+        <section class="detail-example" id="first-example" aria-labelledby="html-example-title">
+            <div class="detail-example-copy">
+                <p class="eyebrow">Try this tiny page</p>
+                <h2 id="html-example-title">Make a friendly introduction.</h2>
+                <p>The tags describe the purpose of each piece. The browser turns them into a heading, text, and a working link.</p>
+                <p class="detail-tip"><span aria-hidden="true">✦</span> Keep heading levels in order; start with one clear <code>&lt;h1&gt;</code>.</p>
+            </div>
+            <div class="detail-code-card">
+                <div class="detail-code-header"><span>hello.html</span><button class="copy-snippet" type="button" data-copy>Copy code</button></div>
+                <pre><code data-snippet>&lt;main&gt;
+  &lt;h1&gt;Hello, world!&lt;/h1&gt;
+  &lt;p&gt;I'm learning HTML.&lt;/p&gt;
+  &lt;a href="about.html"&gt;Meet the maker&lt;/a&gt;
+&lt;/main&gt;</code></pre>
+                <p class="copy-feedback" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="detail-finish">
+            <div><p class="eyebrow">Your first little win</p><h2>Ready to build the structure?</h2><p>Mark this guide complete, then try the next language whenever you're ready.</p></div>
+            <button class="complete-button" id="detail-complete" type="button" aria-pressed="false">Mark HTML guide complete <span aria-hidden="true">✓</span></button>
+            <p class="detail-feedback" role="status" aria-live="polite"></p>
+        </section>
+        <nav class="detail-next" aria-label="Other language guides"><a href="css.html">Next: CSS →</a><a href="python.html">Explore Python →</a></nav>
+    </main>
+
+    <footer class="site-footer"><a class="brand footer-brand" href="website.html"><span class="brand-mark" aria-hidden="true">✿</span><span>code garden</span></a><p>Made for curious minds and first tries <span aria-hidden="true">✿</span></p><a class="back-to-top" href="#main">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+
+</html>
